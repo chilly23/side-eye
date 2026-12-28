@@ -1,0 +1,1 @@
+{"name":"side-eye-orb","private":true,"version":"1.2.3","scripts":{"build":"esbuild src/main.jsx --bundle --minify --jsx=automatic --outfile=../sideeye/assets/orb/app.js --legal-comments=linked"},"dependencies":{"react":"19.2.0","react-dom":"19.2.0","ogl":"1.0.11"},"devDependencies":{"esbuild":"0.27.0"}}
