@@ -1,0 +1,32 @@
+# Generated builds and dependencies
+/release/
+/build/
+/dist/
+/.venv/
+/.release-env/
+/web/node_modules/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local tools and temporary files
+/.taste-skill/
+/.audit-cache/
+.pytest_cache/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+/before-cross-platform.zip
+/docs/preview*.png
+
+# Private runtime data and credentials
+/data/
+/days/
+/reports/
+.env
+.env.*
+!.env.example
+settings.json
+activity.sqlite*
+*.lock-journal
